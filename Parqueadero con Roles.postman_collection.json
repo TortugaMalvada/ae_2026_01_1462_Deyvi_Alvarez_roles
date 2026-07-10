@@ -1,0 +1,229 @@
+{
+  "info": {
+    "_postman_id": "d9be37ad-f0dd-4c6b-8d57-f482e7cf41bd",
+    "name": "Parqueadero con Roles",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55055798",
+    "_collection_link": "https://go.postman.co/collection/55055798-d9be37ad-f0dd-4c6b-8d57-f482e7cf41bd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Error 401",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"code\": \"A1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "parking-spaces 403",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0o66}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"code\": \"A1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "parking-spaces 201",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJ4eEV3Wm9PS3BpVXJwcXhKeEhEZEJhbXFGREtMSmNwWktraWdoMkNrWDhFPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI5NDA4YTQ1OC0zMDcxLTcwYzEtZmNlZi01MjY1ZjI2N2UyN2UiLCJjb2duaXRvOmdyb3VwcyI6WyJBRE1JTiJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV9nazdUTjRNbEoiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiI1bGI3NTU4ZW4xYnM1MGhuaXUxc2kxN2swYSIsImV2ZW50X2lkIjoiZmFjNDhjMzQtZTdhMy00YmRiLTg1MmQtYmIxNDVmOWNmNjEzIiwidG9rZW5fdXNlIjoiYWNjZXNzIiwic2NvcGUiOiJvcGVuaWQgcHJvZmlsZSBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzY1OTExNiwiZXhwIjoxNzgzNjYyNzE2LCJpYXQiOjE3ODM2NTkxMTYsImp0aSI6IjRlZGZkMjZkLWVkNjItNDBkNS05ODU1LTE5ZDM5ZWI1YWE5ZSIsInVzZXJuYW1lIjoiYWRtaW5fcGFya2luZyJ9.F1Pu2jS4cRfvX0i1z47_vFsfAxGO2XaGcyVqtzk5uZMqnqA1vYaqcalmh98SEHVrU4lNg_HIrg7HzmPHEfmZiVCi1asvTCo1TOdhBJzZkRHgQw_IEQoX6xAY8tAuvg1cIxtG1K9pG-ylO611du0Flh61DkhbXJ2QbKQ54fAr4uetewfO4YjVy1F3k7Sj09RhBWreHCiINUJI0tHR-hw5NWMCvQG-n3cK6r8s_KqRDtHdJxbpG4CTMTPCk2GHlnNO4A--ANK_1H7QD7-tFrsBDymGBE26ZEUZV78CQqQ1q3gAhwclzTJk6V0Gz8VuSSQDg5Kez9al4U80XQsiRYQ6MQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"code\": \"A1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "available 200",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJ4eEV3Wm9PS3BpVXJwcXhKeEhEZEJhbXFGREtMSmNwWktraWdoMkNrWDhFPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI5NDA4YTQ1OC0zMDcxLTcwYzEtZmNlZi01MjY1ZjI2N2UyN2UiLCJjb2duaXRvOmdyb3VwcyI6WyJBRE1JTiJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV9nazdUTjRNbEoiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiI1bGI3NTU4ZW4xYnM1MGhuaXUxc2kxN2swYSIsImV2ZW50X2lkIjoiZmFjNDhjMzQtZTdhMy00YmRiLTg1MmQtYmIxNDVmOWNmNjEzIiwidG9rZW5fdXNlIjoiYWNjZXNzIiwic2NvcGUiOiJvcGVuaWQgcHJvZmlsZSBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzY1OTExNiwiZXhwIjoxNzgzNjYyNzE2LCJpYXQiOjE3ODM2NTkxMTYsImp0aSI6IjRlZGZkMjZkLWVkNjItNDBkNS05ODU1LTE5ZDM5ZWI1YWE5ZSIsInVzZXJuYW1lIjoiYWRtaW5fcGFya2luZyJ9.F1Pu2jS4cRfvX0i1z47_vFsfAxGO2XaGcyVqtzk5uZMqnqA1vYaqcalmh98SEHVrU4lNg_HIrg7HzmPHEfmZiVCi1asvTCo1TOdhBJzZkRHgQw_IEQoX6xAY8tAuvg1cIxtG1K9pG-ylO611du0Flh61DkhbXJ2QbKQ54fAr4uetewfO4YjVy1F3k7Sj09RhBWreHCiINUJI0tHR-hw5NWMCvQG-n3cK6r8s_KqRDtHdJxbpG4CTMTPCk2GHlnNO4A--ANK_1H7QD7-tFrsBDymGBE26ZEUZV78CQqQ1q3gAhwclzTJk6V0Gz8VuSSQDg5Kez9al4U80XQsiRYQ6MQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"code\": \"A1\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces/available",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces",
+            "available"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tickets/entry 201",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0o66}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"plate\": \"PBA-1234\",\r\n  \"parkingSpaceId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/tickets/entry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "tickets",
+            "entry"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "token_user",
+      "value": ""
+    },
+    {
+      "key": "token_admin",
+      "value": ""
+    },
+    {
+      "key": "auth_secret_0o66",
+      "secret": true
+    }
+  ]
+}
